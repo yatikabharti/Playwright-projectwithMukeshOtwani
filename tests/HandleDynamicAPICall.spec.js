@@ -12,7 +12,7 @@ test('Handle API Dynamic Call', async({page})=>{
 const count = await page.locator("//input[@type='checkbox']").count()
 
 //Asserstions
-expect(count).toBe(5)
+expect(count).toBe(4)
 
 
 

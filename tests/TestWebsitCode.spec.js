@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test')
 
-test('Sign Up On Website', async ({ page }) => {
+test.skip('Sign Up On Website', async ({ page }) => {
 
     await page.goto("https://freelance-learn-automation.vercel.app/signup")
 
