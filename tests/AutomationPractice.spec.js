@@ -56,7 +56,7 @@ await confrimPopUP.dismiss();
 
 
 
-    test.only('Text Inputs', async({page})=>{
+    test('Text Inputs', async({page})=>{
  await page.goto('https://www.playwrightautomation.com/practice.html#section-text-inputs')
 await page.getByRole('textbox',{name:'Name'}).fill('Yatika')
 await page.getByPlaceholder('Enter your email').fill('yatikas4@gmail.com')

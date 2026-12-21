@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test')
 
-test.only('Testing E2E page', async ({ page }) => {
+test('Testing E2E page', async ({ page }) => {
     await page.goto("https://rahulshettyacademy.com/locatorspractice/")
     const url = await page.url();
     const title = await page.title();

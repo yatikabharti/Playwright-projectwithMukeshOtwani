@@ -23,7 +23,7 @@ await page.getByLabel('Select All').click();
 
    })
 
-   test.only('Select Only Even Number Checkboxes', async({page})=>{
+   test('Select Only Even Number Checkboxes', async({page})=>{
       await page.goto('https://www.playwrightautomation.com/practice.html#section-text-inputs')
 
       const checkBoxes= page.locator('//input[@name="days"]')
