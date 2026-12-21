@@ -54,7 +54,7 @@ test.describe('', () => {
     });
 
 
-    test.only('Handle Mutiple Window Scenario', async ({ browser }) => {
+    test('Handle Mutiple Window Scenario', async ({ browser }) => {
 
         const context = await browser.newContext();
         const page = await context.newPage();

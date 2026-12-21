@@ -2,7 +2,7 @@ const{test, expect}=require('@playwright/test')
 
 test.describe('Website Automation', ()=>{
 
-test.only('Form Control', async({page})=>{
+test('Form Control', async({page})=>{
  await page.goto('https://www.playwrightautomation.com/practice.html#section-text-inputs')
 await page.getByRole('textbox',{name:'Name'}).fill('Yatika')
 await page.getByPlaceholder('Enter your email').fill('yatikas4@gmail.com')
