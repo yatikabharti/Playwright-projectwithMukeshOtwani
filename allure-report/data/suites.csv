@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13269","Handle Mutiple Window Scenario","chromium","2026-12-11","passed","2026-12-11","","HandleMultipleWindowAndTab.spec.js","",""
+"","17048","Form Control","chromium","2026-12-11","passed","2026-12-11","Website Automation","PracticeWebsite.spec.js","",""
+"","43793","Testing E2E page","chromium","2026-12-11","passed","2026-12-11","","E2EUserTest.spec.js","",""
+"","17762","Select Only Even Number Checkboxes","chromium","2026-12-11","passed","2026-12-11","Website Automation","PracticeWebsite.spec.js","",""
+"","16323","Text Inputs","chromium","2026-12-11","passed","2026-12-11","Practice Webstie","AutomationPractice.spec.js","",""

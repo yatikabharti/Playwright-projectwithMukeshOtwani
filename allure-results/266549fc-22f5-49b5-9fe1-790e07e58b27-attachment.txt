@@ -1,0 +1,4 @@
+Website Url is  https://rahulshettyacademy.com/locatorspractice/
+Website Title is  Rahul Shetty Academy - Login page
+Sign in
+World class Tutorials on Selenium, Rest Assured, Protractor, SoapUI, Appium, Cypress, Jmeter, Cucumber, Jira and many more!

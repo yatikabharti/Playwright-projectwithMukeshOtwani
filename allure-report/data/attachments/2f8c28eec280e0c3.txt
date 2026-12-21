@@ -1,0 +1,8 @@
+7
+Odd Checkbo: 1 : sunday - Unchecked
+Even Checkbox: 2 : monday - checked
+Odd Checkbo: 3 : tuesday - Unchecked
+Even Checkbox: 4 : wednesday - checked
+Odd Checkbo: 5 : thursday - Unchecked
+Even Checkbox: 6 : friday - checked
+Odd Checkbo: 7 : saturday - Unchecked
